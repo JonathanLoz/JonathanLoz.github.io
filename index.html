@@ -16,10 +16,10 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
             rel="stylesheet" />
 
-        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 
         <style>
             *,
@@ -2477,6 +2477,10 @@
             .project-pdf {
                 margin: 1.2rem 0 0;
             }
+            /* ===== Loading ===== */
+            .profile-img {
+                height: auto;
+            }
         </style>
     </head>
     <body>
@@ -2636,7 +2640,7 @@
                         </p>
                     </div>
                     <div class="profile-wrapper">
-                        <img src="/assets/img/prof_pic.jpg" alt="Jonathan Lozano-Mayo" class="profile-img" />
+                        <img src="/assets/img/prof_pic.webp" alt="Jonathan Lozano-Mayo" class="profile-img" width="800" height="898" fetchpriority="high" />
                         <p class="portrait-label"><span class="fig-label">Fig. 0</span>The author.</p>
                     </div>
                 </div>
@@ -2994,7 +2998,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/charge_gap_scaling.png" alt="Charge gap finite-size scaling" />
+                                <img src="/assets/img/charge_gap_scaling.webp" alt="Charge gap finite-size scaling" width="1100" height="836" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 1</span>Finite-size scaling of the charge gap \(\Delta_c/t\) at \(U = 4t\) for
                                     several \(V/t\), extrapolated to \(1/L \to 0\). Crosses are reference values from
@@ -3056,7 +3060,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/manganite_domain_walls.png" alt="Simulated domain pattern of a hexagonal manganite" />
+                                <img src="/assets/img/manganite_domain_walls.webp" alt="Simulated domain pattern of a hexagonal manganite" width="1200" height="600" loading="lazy" decoding="async" />
                                 <figcaption><span class="fig-label">Fig. 2</span>Simulated domain pattern of a hexagonal manganite after an electric-field pulse, from the Landau theory of trimerization and polarization used in the paper (frame about 360 × 180 nm). Blue domains are polarized up, red down; lines are domain walls, and six domains meet at each vortex core. The field shrinks the red domains into strips bounded by two \(\pi/3\) walls. When the polar correlation length exceeds the wall width, the oscillating polarization tails of the two walls bind them, and the strips stay about 6 nm wide after the field is removed.</figcaption>
                             </figure>
                         </div>
@@ -3111,13 +3115,14 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img
-                                    src="/assets/img/soliton_figure_latte.png"
-                                    alt="Multi-kink unbinding as quantum fluctuations grow" />
+                                <video data-src="/assets/img/soliton_unbinding.mp4" poster="/assets/img/soliton_unbinding-poster.webp" width="1152" height="832" loop muted playsinline preload="none" aria-label="Multi-kink unbinding as the coupling grows"></video>
                                 <figcaption>
-                                    <span class="fig-label">Fig. 3</span>Sketch of the multi-kink as quantum fluctuations grow. The string of false
-                                    vacuum between the two halves gets longer, and past the critical point the halves
-                                    are no longer bound.
+                                    <span class="fig-label">Fig. 3</span>The multi-kink as quantum fluctuations grow and
+                                    shrink with the coupling \(\beta^2\). Top: the ground state in a box of length 80, with
+                                    the central string between the two halves in red. Bottom: the tension of the string.
+                                    Below \(\beta_c^2\) the tension is positive and the string pulls the halves together.
+                                    Above \(\beta_c^2\) the tension is negative, the string pushes them apart, and the
+                                    multi-kink unbinds.
                                 </figcaption>
                             </figure>
                         </div>
@@ -3161,7 +3166,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <video src="/assets/img/virial.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Virial relations"></video>
+                                <video data-src="/assets/img/virial.mp4" poster="/assets/img/virial-poster.webp" width="1440" height="600" loop muted playsinline preload="none" aria-label="Virial relations"></video>
                                 <figcaption><span class="fig-label">Fig. 4</span>Relative error in the virial relations as a diagnostic tool for numerical solutions. Large alpha values are sensitive to tail errors, while small alpha values are sensitive to the core.</figcaption>
                             </figure>
                         </div>
@@ -3202,7 +3207,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <video src="/assets/img/Kinkdens3.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Multikink collision"></video>
+                                <video data-src="/assets/img/Kinkdens3.mp4" poster="/assets/img/Kinkdens3-poster.webp" width="600" height="400" loop muted playsinline preload="none" aria-label="Multikink collision"></video>
                                 <figcaption>
                                     <span class="fig-label">Fig. 5</span>Energy density of multikink collision. Simulated in Julia with finite
                                     differences and non-reflective boundary conditions.
@@ -3252,7 +3257,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/solitonABC.png" alt="Kink solutions" />
+                                <img src="/assets/img/solitonABC.webp" alt="Kink solutions" width="1200" height="600" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 6</span>Comparison of exact kink solution (dotted) with multikink ansatz (dashed).
                                 </figcaption>
@@ -3295,7 +3300,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img class="pdf-as-img" data-pdf="/assets/img/betaRatio.pdf" alt="IMF analysis" />
+                                <img src="/assets/img/betaRatio.webp" alt="IMF analysis" width="1200" height="492" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 7</span>Star formation efficiency ratio \(\epsilon/\epsilon_{\rm fid}\) vs. galaxy
                                     age for various top-heavy IMFs.
@@ -3340,11 +3345,11 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/hd0A.png" alt="Angular correlations" />
+                                <img src="/assets/img/hd0A.webp" alt="Angular correlations" width="900" height="648" loading="lazy" decoding="async" />
                                 <figcaption><span class="fig-label">Fig. 8</span>Differential yield vs. \(\Delta\phi\).</figcaption>
                             </figure>
                             <figure class="project-figure">
-                                <img src="/assets/img/hd0.png" alt="D0 invariant mass" />
+                                <img src="/assets/img/hd0.png" alt="D0 invariant mass" width="1796" height="972" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 9</span>\(D^0\) invariant mass, Run 3 pp at \(\sqrt{s} = 13.6\) TeV.
                                 </figcaption>
@@ -3391,7 +3396,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/vdmeme.png" alt="Vacuum decay potential" />
+                                <img src="/assets/img/vdmeme.webp" alt="Vacuum decay potential" width="1200" height="800" loading="lazy" decoding="async" />
                                 <figcaption><span class="fig-label">Fig. 10</span>Potential with metastable and stable vacuum.</figcaption>
                             </figure>
                         </div>
@@ -3430,7 +3435,7 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <img src="/assets/img/Maxwells-Equations-close-up.jpeg" alt="Maxwell's equations" />
+                                <img src="/assets/img/Maxwells-Equations-close-up.webp" alt="Maxwell's equations" width="900" height="1200" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 11</span>Maxwell's equations. Credit:
                                     <a
@@ -3739,6 +3744,18 @@
                     <summary>2026</summary>
                 <details class="reading-month" open>
                     <summary>November<span class="reading-count"></span></summary>
+                <div class="reading-day">
+                    <span class="reading-date">25 Nov</span>
+                    <ul class="reading-list">
+                        <li><a href="https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.115.176401" target="_blank">Fröhlich Electron-Phonon Vertex from First Principles</a><span class="reading-source">Phys. Rev. Lett. (2015)</span></li>
+                    </ul>
+                </div>
+                <div class="reading-day">
+                    <span class="reading-date">24 Nov</span>
+                    <ul class="reading-list">
+                        <li><a href="https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.127.197003" target="_blank">Phonon-Mediated Long-Range Attractive Interaction in One-Dimensional Cuprates</a><span class="reading-source">Phys. Rev. Lett. (2021)</span></li>
+                    </ul>
+                </div>
                 <div class="reading-day">
                     <span class="reading-date">16 Nov</span>
                     <ul class="reading-list">
@@ -4267,35 +4284,6 @@
             console.log("%cTry: ↑↑↓↓←→←→BA for a surprise", "color: #888;");
         </script>
 
-        <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
-        <script>
-            (function () {
-                if (window["pdfjsLib"])
-                    pdfjsLib.GlobalWorkerOptions.workerSrc =
-                        "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
-                document.addEventListener("DOMContentLoaded", () => {
-                    document.querySelectorAll("img[data-pdf]").forEach((img) => {
-                        const url = img.getAttribute("data-pdf");
-                        if (url && window["pdfjsLib"]) {
-                            pdfjsLib
-                                .getDocument(url)
-                                .promise.then((pdf) => pdf.getPage(1))
-                                .then((page) => {
-                                    const vp = page.getViewport({ scale: 2 });
-                                    const c = document.createElement("canvas");
-                                    c.width = vp.width;
-                                    c.height = vp.height;
-                                    page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise.then(
-                                        () => {
-                                            img.src = c.toDataURL("image/png");
-                                        }
-                                    );
-                                });
-                        }
-                    });
-                });
-            })();
-        </script>
         <script>
             // brand mark: a 3:2 Lissajous figure whose phase drifts slowly
             (function () {
@@ -5176,6 +5164,26 @@
                     requestAnimationFrame(frame);
                 }
                 if (!still) requestAnimationFrame(frame);
+            })();
+        </script>
+        <script>
+            // figure videos load and play only while they are on screen
+            (function () {
+                const videos = document.querySelectorAll("video[data-src]");
+                if (!("IntersectionObserver" in window)) {
+                    videos.forEach((v) => { v.src = v.dataset.src; v.play().catch(() => {}); });
+                    return;
+                }
+                const io = new IntersectionObserver((entries) => {
+                    for (const e of entries) {
+                        const v = e.target;
+                        if (e.isIntersecting) {
+                            if (!v.getAttribute("src")) v.src = v.dataset.src;
+                            v.play().catch(() => {});
+                        } else if (!v.paused) v.pause();
+                    }
+                }, { rootMargin: "200px 0px" });
+                videos.forEach((v) => io.observe(v));
             })();
         </script>
     </body>
