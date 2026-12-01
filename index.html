@@ -2977,17 +2977,14 @@
                             <button class="details-toggle" onclick="toggleDetails(this)">Read more</button>
                             <div class="details-content">
                                 <p>
-                                    I work with models of Hubbard-Holstein type, in which the electrons interact with each
-                                    other and with local lattice vibrations. The Hilbert space of these models grows
-                                    exponentially with system size. Ground states of gapped local Hamiltonians obey an
-                                    entanglement area law, however, and tensor networks represent them with far fewer
-                                    parameters. The density-matrix renormalization group (DMRG) then reaches the sizes needed
-                                    for a controlled extrapolation.
+                                    I work with models of Hubbard-Holstein type, in which the electrons interact with
+                                    each other and with local lattice vibrations. The density matrix renormalization
+                                    group (DMRG) reaches the system sizes needed for a controlled extrapolation.
                                 </p>
                                 <p>
-                                    As a benchmark of the method, the figure shows the charge gap of the extended Hubbard
-                                    chain across the transition region, extrapolated to the thermodynamic limit and compared
-                                    with published values.
+                                    As a benchmark, the figure shows the charge gap of the extended Hubbard chain across
+                                    the transition region, extrapolated to the thermodynamic limit and compared with
+                                    published values.
                                 </p>
                             </div>
                             <div class="project-tags">
@@ -3001,8 +2998,8 @@
                                 <img src="/assets/img/charge_gap_scaling.webp" alt="Charge gap finite-size scaling" width="1100" height="836" loading="lazy" decoding="async" />
                                 <figcaption>
                                     <span class="fig-label">Fig. 1</span>Finite-size scaling of the charge gap \(\Delta_c/t\) at \(U = 4t\) for
-                                    three values of \(V\). Diamonds are the extrapolations to \(1/L \to 0\). Rings are
-                                    reference values from Ejima et al. Preliminary.
+                                    several \(V/t\), extrapolated to \(1/L \to 0\). Crosses are reference values from
+                                    Ejima et al. Preliminary.
                                 </figcaption>
                             </figure>
                         </div>
@@ -3019,8 +3016,12 @@
                     <div class="project-content">
                         <div class="project-text">
                             <p>
-                                I work on implementations of tensor network methods for simulations of quantum
-                                many-body systems in one dimension, in higher dimensions, and with long-range
+                                A tensor network represents a quantum many-body state as a contraction of small
+                                tensors. The bond dimension, the dimension of the indices shared between tensors, bounds
+                                the entanglement the network can hold, so states with low entanglement are represented
+                                efficiently. In one dimension the network is a matrix product state, the ansatz that the
+                                density matrix renormalization group optimizes. I work on implementations of tensor
+                                networks for simulations in one dimension, in higher dimensions, and with long-range
                                 correlations.
                             </p>
                             <div class="project-tags">
@@ -3053,34 +3054,34 @@
                         <div class="project-text">
                             <p>
                                 In hexagonal manganites such as ErMnO\(_3\), an electric field can push two neighboring
-                                domain walls together until they form a pair. Such pairs have been imaged. They enclose
-                                a domain about 5 nm wide, and they survive for months after the field is removed. I asked
-                                what sets the separation of the two walls in a field, and what keeps the walls together
-                                once the field is gone. One ratio decides the answer: the distance over which the
-                                polarization relaxes, compared with the width of a wall.
+                                domain walls together into a pair. Imaged pairs enclose a domain about 5 nm wide and
+                                survive for months after the field is removed. I asked what sets the separation of the
+                                two walls in a field, and what keeps the walls together once the field is gone. The
+                                answer depends on the ratio of the polar correlation length, the distance over which the
+                                polarization relaxes, to the width of a wall.
                             </p>
                             <button class="details-toggle" onclick="toggleDetails(this)">Read more</button>
                             <div class="details-content">
                                 <p>
-                                    When the polarization relaxes over a shorter distance than the wall width, the pair
-                                    obeys a known solvable model, the biased double sine-Gordon equation, with
-                                    coefficients fixed by the material. Each wall is a sine-Gordon kink. The two kinks
-                                    repel, the field holds them together, and their separation shrinks logarithmically
-                                    with the field, by about 1.5 nm for every decade of field.
+                                    When the correlation length is shorter than the wall width, the pair obeys a
+                                    solvable model, the biased double sine-Gordon equation, with coefficients fixed by
+                                    the material. Each wall is a sine-Gordon kink. The two kinks repel, the field holds
+                                    them together, and their separation shrinks logarithmically with the field, by about
+                                    1.5 nm per decade.
                                 </p>
                                 <p>
-                                    When the polarization relaxes over a longer distance, the reduced model stops
-                                    working. The polarization tail of each wall oscillates, and the tails of the two
-                                    walls bind the pair without any field. The bound pair is 5.7 nm wide, about one unit
-                                    cell more than the imaged pairs, and the field moves its separation by only 0.2 nm.
+                                    Once the correlation length exceeds the wall width, this reduced model fails. The
+                                    polarization tail of each wall oscillates, and the tails of the two walls bind the
+                                    pair without any field. The bound pair is 5.7 nm wide, about one unit cell more than
+                                    the imaged pairs, and the field moves its separation by only 0.2 nm.
                                 </p>
                                 <p>
-                                    The available coefficients do not fix which case ErMnO\(_3\) realizes. Imaging one pair at
-                                    several fields would decide between the two cases, because they differ by an order
-                                    of magnitude in how much the field moves the pair.
+                                    The available coefficients do not fix which case ErMnO\(_3\) realizes. Imaging one
+                                    pair at several fields would distinguish the two cases, because they differ by an
+                                    order of magnitude in how much the field moves the pair.
                                 </p>
                                 <p>
-                                    A uniform field exerts no force on the center of the pair in either case, because
+                                    In either case a uniform field exerts no force on the center of the pair, because
                                     the two outer domains have the same polarization. The field acts only on the
                                     distance between the two walls.
                                 </p>
@@ -3121,19 +3122,19 @@
                                 <p>
                                     The false vacuum between the kinks behaves as a string, and the pressure is the
                                     tension of that string. At one loop the tension changes sign at a coupling of the
-                                    order of the classical energy difference between the two vacua. Beyond that
-                                    coupling the vacuum in the middle is the one with lower energy. Where the tension
-                                    changes sign, its classical and one-loop parts cancel, so the higher orders decide
-                                    whether the sign change survives. To find out, I put the model on a lattice and
-                                    solved it with tensor networks, which do not rely on perturbation theory. The sign change survives, at a smaller coupling, and persists
-                                    in the continuum limit. The Gaussian effective potential, a variational estimate,
-                                    reproduces the crossing to a fraction of a percent.
+                                    order of the classical energy difference between the two vacua. Beyond that coupling
+                                    the vacuum in the middle has the lower energy. Where the tension changes sign, its
+                                    classical and one-loop parts cancel, so the higher orders determine whether the sign
+                                    change survives. I put the model on a lattice and solved it with tensor networks,
+                                    which do not rely on perturbation theory. The sign change survives, at a smaller
+                                    coupling, and persists in the continuum limit. The Gaussian effective potential, a
+                                    variational estimate, reproduces the crossing to a fraction of a percent.
                                 </p>
                                 <p>
                                     On a finite chain I can watch the multi-kink unbind. As the coupling grows the
                                     string gets longer, and past the crossing the string fills the box. In the bound
                                     states I computed, the mass stays within ten percent of its classical value, so the
-                                    mass does not signal the loss of binding and the sign of the tension does.
+                                    loss of binding shows in the sign of the tension and not in the mass.
                                 </p>
                                 <p>
                                     Accepted in JHEP; preprint at
@@ -3199,8 +3200,8 @@
                         </div>
                         <div class="project-figures">
                             <figure class="project-figure">
-                                <video data-src="/assets/img/virial.mp4" poster="/assets/img/virial-poster.webp" width="1440" height="600" loop muted playsinline preload="none" aria-label="Virial relations"></video>
-                                <figcaption><span class="fig-label">Fig. 5</span>Relative error in the virial relations as a diagnostic tool for numerical solutions. Large alpha values are sensitive to tail errors, while small alpha values are sensitive to the core.</figcaption>
+                                <video data-src="/assets/img/virial.mp4" poster="/assets/img/virial-poster.webp" width="1000" height="760" loop muted playsinline preload="none" aria-label="Virial relations"></video>
+                                <figcaption><span class="fig-label">Fig. 5</span>Relative error in the virial relations as a diagnostic tool for numerical solutions. For each alpha the gradient and potential terms have the same net area. Large alpha values are sensitive to tail errors, while small alpha values are sensitive to the core.</figcaption>
                             </figure>
                         </div>
                     </div>
